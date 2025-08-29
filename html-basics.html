@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Basics - Web Development Learning Hub</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- External CSS link -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+  <style>
+    .code-example {
+      background-color: #f8f9fa;
+      border: 1px solid #dee2e6;
+      border-radius: 5px;
+      padding: 15px;
+      margin: 10px 0;
+      font-family: 'Courier New', monospace;
+    }
+    .html-element {
+      background-color: #e3f2fd;
+      border-left: 4px solid #2196f3;
+      padding: 15px;
+      margin: 15px 0;
+    }
+    .semantic-example {
+      background-color: #f3e5f5;
+      border: 2px solid #9c27b0;
+      border-radius: 8px;
+      padding: 20px;
+      margin: 20px 0;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class="fas fa-code me-2"></i>Web Dev Hub
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">
+              <i class="fas fa-home me-1"></i>Home
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="html-basics.html">
+              <i class="fab fa-html5 me-1"></i>HTML
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="css-basics.html">
+              <i class="fab fa-css3-alt me-1"></i>CSS
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="bootstrap-basics.html">
+              <i class="fab fa-bootstrap me-1"></i>Bootstrap
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="javascript-basics.html">
+              <i class="fab fa-js-square me-1"></i>JavaScript
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="bg-primary text-white py-5 mt-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8 mx-auto text-center">
+          <h1 class="display-4 fw-bold">
+            <i class="fab fa-html5 me-3"></i>HTML Basics
+          </h1>
+          <p class="lead">Learn the foundation of web development with HTML structure, elements, and semantic markup</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <div class="container mt-5">
+    
+    <!-- What is HTML Section -->
+    <section class="mb-5">
+      <h2><i class="fas fa-info-circle me-2"></i>What is HTML?</h2>
+      <div class="row">
+        <div class="col-lg-8">
+          <p class="lead">HTML (HyperText Markup Language) is the standard markup language for creating web pages. It describes the structure of a web page semantically and originally included cues for the appearance of the document.</p>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item"><strong>HyperText:</strong> Links that connect web pages to one another</li>
+            <li class="list-group-item"><strong>Markup:</strong> Text with special meaning that the browser interprets</li>
+            <li class="list-group-item"><strong>Language:</strong> A standardized system of codes and syntax</li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <div class="card">
+            <div class="card-body text-center">
+              <i class="fab fa-html5 fa-5x text-danger mb-3"></i>
+              <h5 class="card-title">HTML5</h5>
+              <p class="card-text">Latest version with modern features</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Basic HTML Structure -->
+    <section class="mb-5">
+      <h2><i class="fas fa-code me-2"></i>Basic HTML Structure</h2>
+      <div class="code-example">
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Page Title&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;This is a heading&lt;/h1&gt;
+    &lt;p&gt;This is a paragraph.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+      </div>
+      <div class="row mt-3">
+        <div class="col-md-6">
+          <h5>Document Type Declaration</h5>
+          <p><code>&lt;!DOCTYPE html&gt;</code> tells the browser this is an HTML5 document</p>
+        </div>
+        <div class="col-md-6">
+          <h5>HTML Element</h5>
+          <p><code>&lt;html&gt;</code> is the root element containing all other elements</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HTML Elements Section -->
+    <section class="mb-5">
+      <h2><i class="fas fa-tags me-2"></i>Common HTML Elements</h2>
+      
+      <!-- Headings -->
+      <div class="html-element">
+        <h3>Headings (h1 to h6)</h3>
+        <div class="row">
+          <div class="col-md-6">
+            <h1>Heading 1 (h1)</h1>
+            <h2>Heading 2 (h2)</h2>
+            <h3>Heading 3 (h3)</h3>
+            <h4>Heading 4 (h4)</h4>
+            <h5>Heading 5 (h5)</h5>
+            <h6>Heading 6 (h6)</h6>
+          </div>
+          <div class="col-md-6">
+            <div class="code-example">
+              <code>&lt;h1&gt;Heading 1&lt;/h1&gt;<br>
+              &lt;h2&gt;Heading 2&lt;/h2&gt;<br>
+              &lt;h3&gt;Heading 3&lt;/h3&gt;</code>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Paragraphs and Text -->
+      <div class="html-element">
+        <h3>Paragraphs and Text Formatting</h3>
+        <div class="row">
+          <div class="col-md-6">
+            <p>This is a regular paragraph.</p>
+            <p><strong>This text is bold.</strong></p>
+            <p><em>This text is italicized.</em></p>
+            <p><mark>This text is highlighted.</mark></p>
+            <p><small>This text is smaller.</small></p>
+          </div>
+          <div class="col-md-6">
+            <div class="code-example">
+              <code>&lt;p&gt;This is a regular paragraph.&lt;/p&gt;<br>
+              &lt;p&gt;&lt;strong&gt;This text is bold.&lt;/strong&gt;&lt;/p&gt;<br>
+              &lt;p&gt;&lt;em&gt;This text is italicized.&lt;/em&gt;&lt;/p&gt;</code>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lists -->
+      <div class="html-element">
+        <h3>Lists</h3>
+        <div class="row">
+          <div class="col-md-6">
+            <h5>Unordered List:</h5>
+            <ul>
+              <li>First item</li>
+              <li>Second item</li>
+              <li>Third item</li>
+            </ul>
+            
+            <h5>Ordered List:</h5>
+            <ol>
+              <li>First step</li>
+              <li>Second step</li>
+              <li>Third step</li>
+            </ol>
+          </div>
+          <div class="col-md-6">
+            <div class="code-example">
+              <code>&lt;ul&gt;<br>
+              &nbsp;&nbsp;&lt;li&gt;First item&lt;/li&gt;<br>
+              &nbsp;&nbsp;&lt;li&gt;Second item&lt;/li&gt;<br>
+              &lt;/ul&gt;<br><br>
+              &lt;ol&gt;<br>
+              &nbsp;&nbsp;&lt;li&gt;First step&lt;/li&gt;<br>
+              &nbsp;&nbsp;&lt;li&gt;Second step&lt;/li&gt;<br>
+              &lt;/ol&gt;</code>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Links and Images -->
+      <div class="html-element">
+        <h3>Links and Images</h3>
+        <div class="row">
+          <div class="col-md-6">
+            <p><a href="https://www.example.com" target="_blank">This is a link</a></p>
+            <p><a href="mailto:info@example.com">Send us an email</a></p>
+            <p><a href="tel:+1234567890">Call us: +1 (234) 567-890</a></p>
+          </div>
+          <div class="col-md-6">
+            <div class="code-example">
+              <code>&lt;a href="https://www.example.com"&gt;This is a link&lt;/a&gt;<br>
+              &lt;a href="mailto:info@example.com"&gt;Send us an email&lt;/a&gt;<br>
+              &lt;a href="tel:+1234567890"&gt;Call us&lt;/a&gt;</code>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Semantic HTML Section -->
+    <section class="mb-5">
+      <h2><i class="fas fa-sitemap me-2"></i>Semantic HTML</h2>
+      <p class="lead">Semantic HTML uses meaningful tags that clearly describe their purpose to both the browser and the developer.</p>
+      
+      <div class="semantic-example">
+        <header class="bg-light p-3 mb-3">
+          <h4>Header Section</h4>
+          <p>This represents the header of a page or section</p>
+        </header>
+        
+        <nav class="bg-info p-3 mb-3">
+          <h4>Navigation Section</h4>
+          <p>This represents navigation links</p>
+        </nav>
+        
+        <main class="bg-warning p-3 mb-3">
+          <h4>Main Content</h4>
+          <p>This represents the main content of the page</p>
+        </main>
+        
+        <aside class="bg-success p-3 mb-3">
+          <h4>Sidebar</h4>
+          <p>This represents content that is tangentially related to the main content</p>
+        </aside>
+        
+        <footer class="bg-secondary p-3">
+          <h4>Footer</h4>
+          <p>This represents the footer of a page or section</p>
+        </footer>
+      </div>
+
+      <div class="code-example mt-3">
+        <pre><code>&lt;header&gt;
+    &lt;h1&gt;Page Title&lt;/h1&gt;
+&lt;/header&gt;
+
+&lt;nav&gt;
+    &lt;ul&gt;
+        &lt;li&gt;&lt;a href="#"&gt;Home&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="#"&gt;About&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+&lt;/nav&gt;
+
+&lt;main&gt;
+    &lt;article&gt;
+        &lt;h2&gt;Article Title&lt;/h2&gt;
+        &lt;p&gt;Article content...&lt;/p&gt;
+    &lt;/article&gt;
+&lt;/main&gt;
+
+&lt;footer&gt;
+    &lt;p&gt;Copyright 2024&lt;/p&gt;
+&lt;/footer&gt;</code></pre>
+      </div>
+    </section>
+
+    <!-- Forms Section -->
+    <section class="mb-5">
+      <h2><i class="fas fa-wpforms me-2"></i>HTML Forms</h2>
+      <p class="lead">Forms allow users to input data and submit it to a server.</p>
+      
+      <div class="row">
+        <div class="col-lg-6">
+          <form class="border p-4 rounded">
+            <h4>Contact Form Example</h4>
+            
+            <div class="mb-3">
+              <label for="name" class="form-label">Name:</label>
+              <input type="text" class="form-control" id="name" name="name" required>
+            </div>
+            
+            <div class="mb-3">
+              <label for="email" class="form-label">Email:</label>
+              <input type="email" class="form-control" id="email" name="email" required>
+            </div>
+            
+            <div class="mb-3">
+              <label for="message" class="form-label">Message:</label>
+              <textarea class="form-control" id="message" name="message" rows="3"></textarea>
+            </div>
+            
+            <div class="mb-3">
+              <label class="form-label">Favorite Color:</label>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="color" id="red" value="red">
+                <label class="form-check-label" for="red">Red</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="color" id="blue" value="blue">
+                <label class="form-check-label" for="blue">Blue</label>
+              </div>
+            </div>
+            
+            <button type="submit" class="btn btn-primary">Submit</button>
+          </form>
+        </div>
+        
+        <div class="col-lg-6">
+          <div class="code-example">
+            <pre><code>&lt;form&gt;
+    &lt;div class="mb-3"&gt;
+        &lt;label for="name"&gt;Name:&lt;/label&gt;
+        &lt;input type="text" id="name" name="name" required&gt;
+    &lt;/div&gt;
+    
+    &lt;div class="mb-3"&gt;
+        &lt;label for="email"&gt;Email:&lt;/label&gt;
+        &lt;input type="email" id="email" name="email" required&gt;
+    &lt;/div&gt;
+    
+    &lt;button type="submit"&gt;Submit&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tables Section -->
+    <section class="mb-5">
+      <h2><i class="fas fa-table me-2"></i>HTML Tables</h2>
+      <p class="lead">Tables are used to display data in rows and columns.</p>
+      
+      <div class="table-responsive">
+        <table class="table table-striped table-bordered">
+          <thead class="table-dark">
+            <tr>
+              <th>Name</th>
+              <th>Age</th>
+              <th>City</th>
+              <th>Occupation</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>John Doe</td>
+              <td>25</td>
+              <td>New York</td>
+              <td>Developer</td>
+            </tr>
+            <tr>
+              <td>Jane Smith</td>
+              <td>30</td>
+              <td>Los Angeles</td>
+              <td>Designer</td>
+            </tr>
+            <tr>
+              <td>Bob Johnson</td>
+              <td>35</td>
+              <td>Chicago</td>
+              <td>Manager</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="code-example mt-3">
+        <pre><code>&lt;table&gt;
+    &lt;thead&gt;
+        &lt;tr&gt;
+            &lt;th&gt;Name&lt;/th&gt;
+            &lt;th&gt;Age&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+        &lt;tr&gt;
+            &lt;td&gt;John Doe&lt;/td&gt;
+            &lt;td&gt;25&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tbody&gt;
+&lt;/table&gt;</code></pre>
+      </div>
+    </section>
+
+    <!-- Best Practices Section -->
+    <section class="mb-5">
+      <h2><i class="fas fa-check-circle me-2"></i>HTML Best Practices</h2>
+      <div class="row">
+        <div class="col-lg-6">
+          <div class="card border-success">
+            <div class="card-header bg-success text-white">
+              <h5 class="mb-0"><i class="fas fa-thumbs-up me-2"></i>Do's</h5>
+            </div>
+            <div class="card-body">
+              <ul class="list-unstyled">
+                <li><i class="fas fa-check text-success me-2"></i>Use semantic HTML elements</li>
+                <li><i class="fas fa-check text-success me-2"></i>Always include alt attributes for images</li>
+                <li><i class="fas fa-check text-success me-2"></i>Use proper heading hierarchy (h1 → h2 → h3)</li>
+                <li><i class="fas fa-check text-success me-2"></i>Validate your HTML</li>
+                <li><i class="fas fa-check text-success me-2"></i>Keep your code clean and indented</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="card border-danger">
+            <div class="card-header bg-danger text-white">
+              <h5 class="mb-0"><i class="fas fa-times-circle me-2"></i>Don'ts</h5>
+            </div>
+            <div class="card-body">
+              <ul class="list-unstyled">
+                <li><i class="fas fa-times text-danger me-2"></i>Don't use deprecated tags</li>
+                <li><i class="fas fa-times text-danger me-2"></i>Don't skip closing tags</li>
+                <li><i class="fas fa-times text-danger me-2"></i>Don't use tables for layout</li>
+                <li><i class="fas fa-times text-danger me-2"></i>Don't forget accessibility</li>
+                <li><i class="fas fa-times text-danger me-2"></i>Don't use inline styles</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-4 mt-5">
+    <div class="container">
+      <p>&copy; 2024 Web Development Learning Hub. Created by Swikriti Bashyal.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS and Popper.js -->
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.min.js"></script>
+  <!-- Custom JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>

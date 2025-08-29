@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Basics - Web Development Learning Hub</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- External CSS link -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+  <style>
+    .code-example {
+      background-color: #f8f9fa;
+      border: 1px solid #dee2e6;
+      border-radius: 5px;
+      padding: 15px;
+      margin: 10px 0;
+      font-family: 'Courier New', monospace;
+    }
+    .js-demo {
+      background-color: #fff3cd;
+      border: 2px solid #ffc107;
+      border-radius: 8px;
+      padding: 20px;
+      margin: 20px 0;
+    }
+    .interactive-demo {
+      background-color: #d1ecf1;
+      border: 2px solid #17a2b8;
+      border-radius: 8px;
+      padding: 20px;
+      margin: 20px 0;
+      text-align: center;
+    }
+    .function-example {
+      background-color: #e8f5e8;
+      border-left: 4px solid #28a745;
+      padding: 15px;
+      margin: 15px 0;
+    }
+    .dom-example {
+      background-color: #f3e5f5;
+      border: 2px solid #9c27b0;
+      border-radius: 8px;
+      padding: 20px;
+      margin: 20px 0;
+    }
+    .event-example {
+      background-color: #f8d7da;
+      border: 2px solid #dc3545;
+      border-radius: 8px;
+      padding: 20px;
+      margin: 20px 0;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class="fas fa-code me-2"></i>Web Dev Hub
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">
+              <i class="fas fa-home me-1"></i>Home
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="html-basics.html">
+              <i class="fab fa-html5 me-1"></i>HTML
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="css-basics.html">
+              <i class="fab fa-css3-alt me-1"></i>CSS
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="bootstrap-basics.html">
+              <i class="fab fa-bootstrap me-1"></i>Bootstrap
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="javascript-basics.html">
+              <i class="fab fa-js-square me-1"></i>JavaScript
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="bg-warning text-dark py-5 mt-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8 mx-auto text-center">
+          <h1 class="display-4 fw-bold">
+            <i class="fab fa-js-square me-3"></i>JavaScript Basics
+          </h1>
+          <p class="lead">Learn JavaScript fundamentals to add interactivity and dynamic behavior to your websites</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <div class="container mt-5">
+    
+    <!-- What is JavaScript Section -->
+    <section class="mb-5">
+      <h2><i class="fas fa-info-circle me-2"></i>What is JavaScript?</h2>
+      <div class="row">
+        <div class="col-lg-8">
+          <p class="lead">JavaScript is a high-level, interpreted programming language that is one of the core technologies of the World Wide Web. It enables interactive web pages and is an essential part of web applications.</p>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item"><strong>Client-side:</strong> Runs in the user's web browser</li>
+            <li class="list-group-item"><strong>Dynamic:</strong> Can change content and behavior after page loads</li>
+            <li class="list-group-item"><strong>Event-driven:</strong> Responds to user interactions</li>
+            <li class="list-group-item"><strong>Object-oriented:</strong> Supports object-oriented programming concepts</li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <div class="card">
+            <div class="card-body text-center">
+              <i class="fab fa-js-square fa-5x text-warning mb-3"></i>
+              <h5 class="card-title">ES6+</h5>
+              <p class="card-text">Modern JavaScript with advanced features</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JavaScript Syntax Section -->
+    <section class="mb-5">
+      <h2><i class="fas fa-code me-2"></i>JavaScript Syntax</h2>
+      <p class="lead">JavaScript has a C-like syntax and is case-sensitive.</p>
+      
+      <div class="js-demo">
+        <h4>Basic Syntax Examples</h4>
+        <div class="row">
+          <div class="col-md-6">
+            <h5>Variables and Data Types</h5>
+            <div class="code-example">
+              <code>// Variable declaration<br>
+              let name = "John";<br>
+              const age = 25;<br>
+              var city = "New York";<br><br>
+              
+              // Data types<br>
+              let isStudent = true;        // Boolean<br>
+              let score = 95.5;            // Number<br>
+              let hobbies = ["reading", "gaming"];  // Array</code>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <h5>Console Output</h5>
+            <div class="code-example">
+              <code>// Console methods<br>
+              console.log("Hello World");<br>
+              console.error("Error message");<br>
+              console.warn("Warning message");<br>
+              console.info("Info message");</code>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Variables and Data Types Section -->
+    <section class="mb-5">
+      <h2><i class="fas fa-database me-2"></i>Variables and Data Types</h2>
+      
+      <div class="function-example">
+        <h4>Variable Declaration</h4>
+        <div class="row">
+          <div class="col-md-6">
+            <h5>Modern JavaScript (ES6+)</h5>
+            <div class="code-example">
+              <code>// let - block-scoped, can be reassigned<br>
+              let count = 0;<br>
+              count = 1; // ✅ Valid<br><br>
+              
+              // const - block-scoped, cannot be reassigned<br>
+              const PI = 3.14159;<br>
+              // PI = 3.14; // ❌ Error<br><br>
+              
+              // var - function-scoped (avoid in modern JS)<br>
+              var oldWay = "legacy";</code>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <h5>Data Types</h5>
+            <div class="code-example">
+              <code>// Primitive types<br>
+              let string = "Hello";<br>
+              let number = 42;<br>
+              let boolean = true;<br>
+              let undefined = undefined;<br>
+              let null = null;<br>
+              let symbol = Symbol("id");<br><br>
+              
+              // Reference types<br>
+              let object = { name: "John" };<br>
+              let array = [1, 2, 3];<br>
+              let function = function() {};</code>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Demo -->
+      <div class="interactive-demo">
+        <h4>Variable Demo</h4>
+        <div class="row">
+          <div class="col-md-6">
+            <button class="btn btn-primary" onclick="demoVariables()">Run Variable Demo</button>
+            <div id="variableOutput" class="mt-3 p-3 bg-light border rounded"></div>
+          </div>
+          <div class="col-md-6">
+            <div class="code-example">
+              <code>function demoVariables() {<br>
+              &nbsp;&nbsp;let name = "JavaScript";<br>
+              &nbsp;&nbsp;const version = "ES6+";<br>
+              &nbsp;&nbsp;let isAwesome = true;<br>
+              &nbsp;&nbsp;let features = ["ES6", "Modules", "Classes"];<br><br>
+              &nbsp;&nbsp;console.log(name, version, isAwesome, features);<br>
+              }</code>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Functions Section -->
+    <section class="mb-5">
+      <h2><i class="fas fa-cogs me-2"></i>Functions</h2>
+      <p class="lead">Functions are reusable blocks of code that can be called to perform specific tasks.</p>
+      
+      <div class="function-example">
+        <h4>Function Declarations</h4>
+        <div class="row">
+          <div class="col-md-6">
+            <h5>Traditional Function</h5>
+            <div class="code-example">
+              <code>// Function declaration<br>
+              function greet(name) {<br>
+              &nbsp;&nbsp;return "Hello, " + name + "!";<br>
+              }<br><br>
+              
+              // Function expression<br>
+              const greet2 = function(name) {<br>
+              &nbsp;&nbsp;return "Hello, " + name + "!";<br>
+              };<br><br>
+              
+              // Arrow function (ES6+)<br>
+              const greet3 = (name) => {<br>
+              &nbsp;&nbsp;return "Hello, " + name + "!";<br>
+              };</code>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <h5>Function Call</h5>
+            <div class="code-example">
+              <code>// Call the function<br>
+              let message = greet("Alice");<br>
+              console.log(message); // "Hello, Alice!"<br><br>
+              
+              // Arrow function with implicit return<br>
+              const add = (a, b) => a + b;<br>
+              console.log(add(5, 3)); // 8</code>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Function Demo -->
+      <div class="interactive-demo">
+        <h4>Function Demo</h4>
+        <div class="row">
+          <div class="col-md-6">
+            <div class="mb-3">
+              <label for="functionInput" class="form-label">Enter your name:</label>
+              <input type="text" class="form-control" id="functionInput" placeholder="Your name">
+            </div>
+            <button class="btn btn-success" onclick="callGreetFunction()">Greet Me!</button>
+            <div id="functionOutput" class="mt-3 p-3 bg-light border rounded"></div>
+          </div>
+          <div class="col-md-6">
+            <div class="code-example">
+              <code>function greet(name) {<br>
+              &nbsp;&nbsp;if (name && name.trim() !== "") {<br>
+              &nbsp;&nbsp;&nbsp;&nbsp;return "Hello, " + name + "! Welcome to JavaScript!";<br>
+              &nbsp;&nbsp;} else {<br>
+              &nbsp;&nbsp;&nbsp;&nbsp;return "Hello, stranger! Please enter your name.";<br>
+              &nbsp;&nbsp;}<br>
+              }</code>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Control Flow Section -->
+    <section class="mb-5">
+      <h2><i class="fas fa-project-diagram me-2"></i>Control Flow</h2>
+      <p class="lead">Control flow statements determine the order in which code is executed.</p>
+      
+      <div class="js-demo">
+        <h4>Conditional Statements</h4>
+        <div class="row">
+          <div class="col-md-6">
+            <h5>If-Else Statements</h5>
+            <div class="code-example">
+              <code>let age = 18;<br><br>
+              
+              if (age >= 18) {<br>
+              &nbsp;&nbsp;console.log("You are an adult");<br>
+              } else if (age >= 13) {<br>
+              &nbsp;&nbsp;console.log("You are a teenager");<br>
+              } else {<br>
+              &nbsp;&nbsp;console.log("You are a child");<br>
+              }</code>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <h5>Switch Statement</h5>
+            <div class="code-example">
+              <code>let day = "Monday";<br><br>
+              
+              switch(day) {<br>
+              &nbsp;&nbsp;case "Monday":<br>
+              &nbsp;&nbsp;&nbsp;&nbsp;console.log("Start of work week");<br>
+              &nbsp;&nbsp;&nbsp;&nbsp;break;<br>
+              &nbsp;&nbsp;case "Friday":<br>
+              &nbsp;&nbsp;&nbsp;&nbsp;console.log("TGIF!");<br>
+              &nbsp;&nbsp;&nbsp;&nbsp;break;<br>
+              &nbsp;&nbsp;default:<br>
+              &nbsp;&nbsp;&nbsp;&nbsp;console.log("Regular day");<br>
+              }</code>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Loops Demo -->
+      <div class="js-demo mt-4">
+        <h4>Loops</h4>
+        <div class="row">
+          <div class="col-md-6">
+            <h5>For Loop</h5>
+            <div class="code-example">
+              <code>// Traditional for loop<br>
+              for (let i = 0; i < 5; i++) {<br>
+              &nbsp;&nbsp;console.log("Count: " + i);<br>
+              }<br><br>
+              
+              // For...of loop (ES6+)<br>
+              const colors = ["red", "green", "blue"];<br>
+              for (let color of colors) {<br>
+              &nbsp;&nbsp;console.log(color);<br>
+              }</code>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <h5>While Loop</h5>
+            <div class="code-example">
+              <code>let count = 0;<br><br>
+              
+              while (count < 3) {<br>
+              &nbsp;&nbsp;console.log("Count: " + count);<br>
+              &nbsp;&nbsp;count++;<br>
+              }<br><br>
+              
+              // Do...while loop<br>
+              let num = 0;<br>
+              do {<br>
+              &nbsp;&nbsp;console.log("Number: " + num);<br>
+              &nbsp;&nbsp;num++;<br>
+              } while (num < 3);</code>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Control Flow Demo -->
+      <div class="interactive-demo">
+        <h4>Control Flow Demo</h4>
+        <div class="row">
+          <div class="col-md-6">
+            <div class="mb-3">
+              <label for="ageInput" class="form-label">Enter your age:</label>
+              <input type="number" class="form-control" id="ageInput" placeholder="Your age">
+            </div>
+            <button class="btn btn-info" onclick="checkAge()">Check Age</button>
+            <div id="ageOutput" class="mt-3 p-3 bg-light border rounded"></div>
+          </div>
+          <div class="col-md-6">
+            <div class="code-example">
+              <code>function checkAge() {<br>
+              &nbsp;&nbsp;let age = parseInt(document.getElementById("ageInput").value);<br>
+              &nbsp;&nbsp;let result = "";<br><br>
+              &nbsp;&nbsp;if (age >= 18) {<br>
+              &nbsp;&nbsp;&nbsp;&nbsp;result = "You are an adult!";<br>
+              &nbsp;&nbsp;} else if (age >= 13) {<br>
+              &nbsp;&nbsp;&nbsp;&nbsp;result = "You are a teenager!";<br>
+              &nbsp;&nbsp;} else {<br>
+              &nbsp;&nbsp;&nbsp;&nbsp;result = "You are a child!";<br>
+              &nbsp;&nbsp;}<br><br>
+              &nbsp;&nbsp;document.getElementById("ageOutput").innerHTML = result;<br>
+              }</code>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Arrays and Objects Section -->
+    <section class="mb-5">
+      <h2><i class="fas fa-list me-2"></i>Arrays and Objects</h2>
+      
+      <div class="function-example">
+        <h4>Arrays</h4>
+        <div class="row">
+          <div class="col-md-6">
+            <h5>Array Creation and Methods</h5>
+            <div class="code-example">
+              <code>// Create arrays<br>
+              let fruits = ["apple", "banana", "orange"];<br>
+              let numbers = [1, 2, 3, 4, 5];<br><br>
+              
+              // Array methods<br>
+              fruits.push("grape");        // Add to end<br>
+              fruits.unshift("kiwi");      // Add to beginning<br>
+              fruits.pop();                // Remove from end<br>
+              fruits.shift();              // Remove from beginning<br><br>
+              
+              // Array iteration<br>
+              fruits.forEach(fruit => {<br>
+              &nbsp;&nbsp;console.log(fruit);<br>
+              });</code>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <h5>Array Methods (ES6+)</h5>
+            <div class="code-example">
+              <code>// Map - transform elements<br>
+              let doubled = numbers.map(n => n * 2);<br><br>
+              
+              // Filter - select elements<br>
+              let evenNumbers = numbers.filter(n => n % 2 === 0);<br><br>
+              
+              // Reduce - combine elements<br>
+              let sum = numbers.reduce((acc, n) => acc + n, 0);<br><br>
+              
+              // Find - find first match<br>
+              let firstEven = numbers.find(n => n % 2 === 0);</code>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="function-example mt-4">
+        <h4>Objects</h4>
+        <div class="row">
+          <div class="col-md-6">
+            <h5>Object Creation</h5>
+            <div class="code-example">
+              <code>// Object literal<br>
+              let person = {<br>
+              &nbsp;&nbsp;name: "John",<br>
+              &nbsp;&nbsp;age: 30,<br>
+              &nbsp;&nbsp;city: "New York",<br>
+              &nbsp;&nbsp;greet: function() {<br>
+              &nbsp;&nbsp;&nbsp;&nbsp;return "Hello, I'm " + this.name;<br>
+              &nbsp;&nbsp;}<br>
+              };<br><br>
+              
+              // Access properties<br>
+              console.log(person.name);<br>
+              console.log(person["age"]);<br>
+              console.log(person.greet());</code>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <h5>Object Methods (ES6+)</h5>
+            <div class="code-example">
+              <code>// Object destructuring<br>
+              let { name, age } = person;<br><br>
+              
+              // Spread operator<br>
+              let personCopy = { ...person };<br><br>
+              
+              // Object.keys, values, entries<br>
+              let keys = Object.keys(person);<br>
+              let values = Object.values(person);<br>
+              let entries = Object.entries(person);</code>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Arrays Demo -->
+      <div class="interactive-demo">
+        <h4>Arrays Demo</h4>
+        <div class="row">
+          <div class="col-md-6">
+            <button class="btn btn-primary" onclick="demoArrays()">Run Arrays Demo</button>
+            <div id="arraysOutput" class="mt-3 p-3 bg-light border rounded"></div>
+          </div>
+          <div class="col-md-6">
+            <div class="code-example">
+              <code>function demoArrays() {<br>
+              &nbsp;&nbsp;let numbers = [1, 2, 3, 4, 5];<br>
+              &nbsp;&nbsp;let doubled = numbers.map(n => n * 2);<br>
+              &nbsp;&nbsp;let evenNumbers = numbers.filter(n => n % 2 === 0);<br>
+              &nbsp;&nbsp;let sum = numbers.reduce((acc, n) => acc + n, 0);<br><br>
+              &nbsp;&nbsp;console.log("Original:", numbers);<br>
+              &nbsp;&nbsp;console.log("Doubled:", doubled);<br>
+              &nbsp;&nbsp;console.log("Even:", evenNumbers);<br>
+              &nbsp;&nbsp;console.log("Sum:", sum);<br>
+              }</code>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOM Manipulation Section -->
+    <section class="mb-5">
+      <h2><i class="fas fa-sitemap me-2"></i>DOM Manipulation</h2>
+      <p class="lead">The Document Object Model (DOM) allows JavaScript to interact with HTML elements.</p>
+      
+      <div class="dom-example">
+        <h4>DOM Selection and Manipulation</h4>
+        <div class="row">
+          <div class="col-md-6">
+            <h5>Selecting Elements</h5>
+            <div class="code-example">
+              <code>// Select by ID<br>
+              let element = document.getElementById("myId");<br><br>
+              
+              // Select by class<br>
+              let elements = document.getElementsByClassName("myClass");<br><br>
+              
+              // Select by tag name<br>
+              let paragraphs = document.getElementsByTagName("p");<br><br>
+              
+              // Modern selectors (ES6+)<br>
+              let element = document.querySelector(".myClass");<br>
+              let elements = document.querySelectorAll(".myClass");</code>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <h5>Modifying Elements</h5>
+            <div class="code-example">
+              <code>// Change content<br>
+              element.innerHTML = "New content";<br>
+              element.textContent = "Plain text";<br><br>
+              
+              // Change attributes<br>
+              element.setAttribute("class", "newClass");<br>
+              element.className = "newClass";<br><br>
+              
+              // Change styles<br>
+              element.style.backgroundColor = "red";<br>
+              element.style.fontSize = "20px";</code>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive DOM Demo -->
+      <div class="interactive-demo">
+        <h4>DOM Manipulation Demo</h4>
+        <div class="row">
+          <div class="col-md-6">
+            <div class="mb-3">
+              <label for="domInput" class="form-label">Enter text:</label>
+              <input type="text" class="form-control" id="domInput" placeholder="Type something...">
+            </div>
+            <button class="btn btn-success" onclick="updateDOM()">Update Text</button>
+            <button class="btn btn-warning" onclick="changeColor()">Change Color</button>
+            <button class="btn btn-info" onclick="resetDOM()">Reset</button>
+            <div id="domOutput" class="mt-3 p-3 bg-light border rounded">This text will be updated by JavaScript!</div>
+          </div>
+          <div class="col-md-6">
+            <div class="code-example">
+              <code>function updateDOM() {<br>
+              &nbsp;&nbsp;let input = document.getElementById("domInput").value;<br>
+              &nbsp;&nbsp;let output = document.getElementById("domOutput");<br>
+              &nbsp;&nbsp;if (input.trim() !== "") {<br>
+              &nbsp;&nbsp;&nbsp;&nbsp;output.textContent = input;<br>
+              &nbsp;&nbsp;}<br>
+              }<br><br>
+              
+              function changeColor() {<br>
+              &nbsp;&nbsp;let output = document.getElementById("domOutput");<br>
+              &nbsp;&nbsp;let colors = ["red", "blue", "green", "purple"];<br>
+              &nbsp;&nbsp;let randomColor = colors[Math.floor(Math.random() * colors.length)];<br>
+              &nbsp;&nbsp;output.style.color = randomColor;<br>
+              }</code>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Events Section -->
+    <section class="mb-5">
+      <h2><i class="fas fa-mouse-pointer me-2"></i>Events</h2>
+      <p class="lead">Events are actions that occur when users interact with web pages.</p>
+      
+      <div class="event-example">
+        <h4>Event Handling</h4>
+        <div class="row">
+          <div class="col-md-6">
+            <h5>Common Events</h5>
+            <div class="code-example">
+              <code>// Click event<br>
+              element.addEventListener("click", function() {<br>
+              &nbsp;&nbsp;console.log("Element clicked!");<br>
+              });<br><br>
+              
+              // Mouse events<br>
+              element.addEventListener("mouseover", function() {<br>
+              &nbsp;&nbsp;this.style.backgroundColor = "yellow";<br>
+              });<br><br>
+              
+              // Keyboard events<br>
+              element.addEventListener("keydown", function(event) {<br>
+              &nbsp;&nbsp;console.log("Key pressed:", event.key);<br>
+              });</code>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <h5>Event Object</h5>
+            <div class="code-example">
+              <code>element.addEventListener("click", function(event) {<br>
+              &nbsp;&nbsp;event.preventDefault(); // Prevent default behavior<br>
+              &nbsp;&nbsp;event.stopPropagation(); // Stop event bubbling<br>
+              &nbsp;&nbsp;console.log("Event target:", event.target);<br>
+              &nbsp;&nbsp;console.log("Event type:", event.type);<br>
+              });</code>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Events Demo -->
+      <div class="interactive-demo">
+        <h4>Events Demo</h4>
+        <div class="row">
+          <div class="col-md-6">
+            <div id="eventBox" class="p-4 bg-primary text-white text-center" style="cursor: pointer; transition: all 0.3s ease;">
+              <h5>Click me!</h5>
+              <p>Hover over me too!</p>
+            </div>
+            <div id="eventLog" class="mt-3 p-3 bg-light border rounded" style="max-height: 200px; overflow-y: auto;"></div>
+          </div>
+          <div class="col-md-6">
+            <div class="code-example">
+              <code>// Add event listeners<br>
+              let eventBox = document.getElementById("eventBox");<br>
+              let eventLog = document.getElementById("eventLog");<br><br>
+              
+              eventBox.addEventListener("click", function() {<br>
+              &nbsp;&nbsp;logEvent("Click event triggered!");<br>
+              &nbsp;&nbsp;this.style.transform = "scale(1.1)";<br>
+              });<br><br>
+              
+              eventBox.addEventListener("mouseover", function() {<br>
+              &nbsp;&nbsp;logEvent("Mouse over event!");<br>
+              &nbsp;&nbsp;this.style.backgroundColor = "#28a745";<br>
+              });</code>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JavaScript Best Practices Section -->
+    <section class="mb-5">
+      <h2><i class="fas fa-check-circle me-2"></i>JavaScript Best Practices</h2>
+      <div class="row">
+        <div class="col-lg-6">
+          <div class="card border-success">
+            <div class="card-header bg-success text-white">
+              <h5 class="mb-0"><i class="fas fa-thumbs-up me-2"></i>Do's</h5>
+            </div>
+            <div class="card-body">
+              <ul class="list-unstyled">
+                <li><i class="fas fa-check text-success me-2"></i>Use meaningful variable and function names</li>
+                <li><i class="fas fa-check text-success me-2"></i>Use const and let instead of var</li>
+                <li><i class="fas fa-check text-success me-2"></i>Write clean, readable code</li>
+                <li><i class="fas fa-check text-success me-2"></i>Use modern ES6+ features</li>
+                <li><i class="fas fa-check text-success me-2"></i>Handle errors properly</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="card border-danger">
+            <div class="card-header bg-danger text-white">
+              <h5 class="mb-0"><i class="fas fa-times-circle me-2"></i>Don'ts</h5>
+            </div>
+            <div class="card-body">
+              <ul class="list-unstyled">
+                <li><i class="fas fa-times text-danger me-2"></i>Don't use global variables unnecessarily</li>
+                <li><i class="fas fa-times text-danger me-2"></i>Don't forget to handle errors</li>
+                <li><i class="fas fa-times text-danger me-2"></i>Don't use deprecated methods</li>
+                <li><i class="fas fa-times text-danger me-2"></i>Don't ignore browser compatibility</li>
+                <li><i class="fas fa-times text-danger me-2"></i>Don't write overly complex functions</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-4 mt-5">
+    <div class="container">
+      <p>&copy; 2024 Web Development Learning Hub. Created by Swikriti Bashyal.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS and Popper.js -->
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.min.js"></script>
+  
+  <!-- Custom JavaScript -->
+  <script src="script.js"></script>
+  
+  <!-- Page-specific JavaScript -->
+  <script>
+    // Variable demo function
+    function demoVariables() {
+      let name = "JavaScript";
+      const version = "ES6+";
+      let isAwesome = true;
+      let features = ["ES6", "Modules", "Classes"];
+      
+      let output = document.getElementById("variableOutput");
+      output.innerHTML = `
+        <strong>Variables Demo:</strong><br>
+        Name: ${name}<br>
+        Version: ${version}<br>
+        Is Awesome: ${isAwesome}<br>
+        Features: ${features.join(", ")}
+      `;
+      
+      console.log(name, version, isAwesome, features);
+    }
+
+    // Greet function
+    function callGreetFunction() {
+      let input = document.getElementById("functionInput").value;
+      let output = document.getElementById("functionOutput");
+      
+      if (input && input.trim() !== "") {
+        output.innerHTML = greet(input);
+      } else {
+        output.innerHTML = greet("");
+      }
+    }
+
+    function greet(name) {
+      if (name && name.trim() !== "") {
+        return "Hello, " + name + "! Welcome to JavaScript!";
+      } else {
+        return "Hello, stranger! Please enter your name.";
+      }
+    }
+
+    // Age check function
+    function checkAge() {
+      let age = parseInt(document.getElementById("ageInput").value);
+      let result = "";
+      
+      if (age >= 18) {
+        result = "You are an adult!";
+      } else if (age >= 13) {
+        result = "You are a teenager!";
+      } else {
+        result = "You are a child!";
+      }
+      
+      document.getElementById("ageOutput").innerHTML = result;
+    }
+
+    // Arrays demo function
+    function demoArrays() {
+      let numbers = [1, 2, 3, 4, 5];
+      let doubled = numbers.map(n => n * 2);
+      let evenNumbers = numbers.filter(n => n % 2 === 0);
+      let sum = numbers.reduce((acc, n) => acc + n, 0);
+      
+      let output = document.getElementById("arraysOutput");
+      output.innerHTML = `
+        <strong>Arrays Demo:</strong><br>
+        Original: [${numbers.join(", ")}]<br>
+        Doubled: [${doubled.join(", ")}]<br>
+        Even: [${evenNumbers.join(", ")}]<br>
+        Sum: ${sum}
+      `;
+      
+      console.log("Original:", numbers);
+      console.log("Doubled:", doubled);
+      console.log("Even:", evenNumbers);
+      console.log("Sum:", sum);
+    }
+
+    // DOM manipulation functions
+    function updateDOM() {
+      let input = document.getElementById("domInput").value;
+      let output = document.getElementById("domOutput");
+      if (input.trim() !== "") {
+        output.textContent = input;
+      }
+    }
+
+    function changeColor() {
+      let output = document.getElementById("domOutput");
+      let colors = ["red", "blue", "green", "purple"];
+      let randomColor = colors[Math.floor(Math.random() * colors.length)];
+      output.style.color = randomColor;
+    }
+
+    function resetDOM() {
+      let output = document.getElementById("domOutput");
+      output.textContent = "This text will be updated by JavaScript!";
+      output.style.color = "black";
+    }
+
+    // Event logging function
+    function logEvent(message) {
+      let eventLog = document.getElementById("eventLog");
+      let timestamp = new Date().toLocaleTimeString();
+      eventLog.innerHTML += `<div>[${timestamp}] ${message}</div>`;
+      eventLog.scrollTop = eventLog.scrollHeight;
+    }
+
+    // Add event listeners when page loads
+    document.addEventListener("DOMContentLoaded", function() {
+      let eventBox = document.getElementById("eventBox");
+      
+      eventBox.addEventListener("click", function() {
+        logEvent("Click event triggered!");
+        this.style.transform = "scale(1.1)";
+        setTimeout(() => {
+          this.style.transform = "scale(1)";
+        }, 200);
+      });
+      
+      eventBox.addEventListener("mouseover", function() {
+        logEvent("Mouse over event!");
+        this.style.backgroundColor = "#28a745";
+      });
+      
+      eventBox.addEventListener("mouseout", function() {
+        logEvent("Mouse out event!");
+        this.style.backgroundColor = "#007bff";
+      });
+    });
+  </script>
+</body>
+</html>

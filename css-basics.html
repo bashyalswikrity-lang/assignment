@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Basics - Web Development Learning Hub</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- External CSS link -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+  <style>
+    .code-example {
+      background-color: #f8f9fa;
+      border: 1px solid #dee2e6;
+      border-radius: 5px;
+      padding: 15px;
+      margin: 10px 0;
+      font-family: 'Courier New', monospace;
+    }
+    .css-demo {
+      background-color: #e8f5e8;
+      border: 2px solid #4caf50;
+      border-radius: 8px;
+      padding: 20px;
+      margin: 20px 0;
+    }
+    .selector-example {
+      background-color: #fff3cd;
+      border-left: 4px solid #ffc107;
+      padding: 15px;
+      margin: 15px 0;
+    }
+    .box-model-demo {
+      background-color: #d1ecf1;
+      border: 2px solid #17a2b8;
+      border-radius: 8px;
+      padding: 20px;
+      margin: 20px 0;
+      text-align: center;
+    }
+    .flexbox-demo {
+      background-color: #f8d7da;
+      border: 2px solid #dc3545;
+      border-radius: 8px;
+      padding: 20px;
+      margin: 20px 0;
+    }
+    .grid-demo {
+      background-color: #d4edda;
+      border: 2px solid #28a745;
+      border-radius: 8px;
+      padding: 20px;
+      margin: 20px 0;
+    }
+    .animation-demo {
+      background-color: #e2e3e5;
+      border: 2px solid #6c757d;
+      border-radius: 8px;
+      padding: 20px;
+      margin: 20px 0;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class="fas fa-code me-2"></i>Web Dev Hub
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">
+              <i class="fas fa-home me-1"></i>Home
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="html-basics.html">
+              <i class="fab fa-html5 me-1"></i>HTML
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="css-basics.html">
+              <i class="fab fa-css3-alt me-1"></i>CSS
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="bootstrap-basics.html">
+              <i class="fab fa-bootstrap me-1"></i>Bootstrap
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="javascript-basics.html">
+              <i class="fab fa-js-square me-1"></i>JavaScript
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="bg-primary text-white py-5 mt-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8 mx-auto text-center">
+          <h1 class="display-4 fw-bold">
+            <i class="fab fa-css3-alt me-3"></i>CSS Basics
+          </h1>
+          <p class="lead">Master CSS styling, layouts, and responsive design to create beautiful web pages</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <div class="container mt-5">
+    
+    <!-- What is CSS Section -->
+    <section class="mb-5">
+      <h2><i class="fas fa-info-circle me-2"></i>What is CSS?</h2>
+      <div class="row">
+        <div class="col-lg-8">
+          <p class="lead">CSS (Cascading Style Sheets) is a style sheet language used for describing the presentation of a document written in HTML. CSS describes how elements should be rendered on screen, on paper, in speech, or on other media.</p>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item"><strong>Cascading:</strong> Multiple style rules can apply to the same element</li>
+            <li class="list-group-item"><strong>Style:</strong> Defines how HTML elements look and behave</li>
+            <li class="list-group-item"><strong>Sheets:</strong> Organized collections of style rules</li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <div class="card">
+            <div class="card-body text-center">
+              <i class="fab fa-css3-alt fa-5x text-primary mb-3"></i>
+              <h5 class="card-title">CSS3</h5>
+              <p class="card-text">Latest version with advanced features</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CSS Syntax Section -->
+    <section class="mb-5">
+      <h2><i class="fas fa-code me-2"></i>CSS Syntax</h2>
+      <div class="css-demo">
+        <h4>Basic CSS Rule Structure</h4>
+        <div class="code-example">
+          <code>selector {<br>
+          &nbsp;&nbsp;property: value;<br>
+          &nbsp;&nbsp;property: value;<br>
+          }</code>
+        </div>
+        
+        <div class="row mt-3">
+          <div class="col-md-6">
+            <h5>Example:</h5>
+            <div class="code-example">
+              <code>h1 {<br>
+              &nbsp;&nbsp;color: blue;<br>
+              &nbsp;&nbsp;font-size: 24px;<br>
+              &nbsp;&nbsp;text-align: center;<br>
+              }</code>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <h5>Result:</h5>
+            <h1 style="color: blue; font-size: 24px; text-align: center;">Styled Heading</h1>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CSS Selectors Section -->
+    <section class="mb-5">
+      <h2><i class="fas fa-search me-2"></i>CSS Selectors</h2>
+      <p class="lead">Selectors are patterns used to select and style HTML elements.</p>
+      
+      <!-- Element Selector -->
+      <div class="selector-example">
+        <h4>Element Selector</h4>
+        <div class="row">
+          <div class="col-md-6">
+            <p style="color: red; font-size: 18px;">This paragraph is styled using element selector</p>
+          </div>
+          <div class="col-md-6">
+            <div class="code-example">
+              <code>p {<br>
+              &nbsp;&nbsp;color: red;<br>
+              &nbsp;&nbsp;font-size: 18px;<br>
+              }</code>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Class Selector -->
+      <div class="selector-example">
+        <h4>Class Selector</h4>
+        <div class="row">
+          <div class="col-md-6">
+            <p class="highlight">This paragraph uses a class selector</p>
+          </div>
+          <div class="col-md-6">
+            <div class="code-example">
+              <code>.highlight {<br>
+              &nbsp;&nbsp;background-color: yellow;<br>
+              &nbsp;&nbsp;font-weight: bold;<br>
+              }</code>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ID Selector -->
+      <div class="selector-example">
+        <h4>ID Selector</h4>
+        <div class="row">
+          <div class="col-md-6">
+            <p id="unique-text">This paragraph uses an ID selector</p>
+          </div>
+          <div class="col-md-6">
+            <div class="code-example">
+              <code>#unique-text {<br>
+              &nbsp;&nbsp;color: purple;<br>
+              &nbsp;&nbsp;font-size: 22px;<br>
+              &nbsp;&nbsp;font-style: italic;<br>
+              }</code>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Attribute Selector -->
+      <div class="selector-example">
+        <h4>Attribute Selector</h4>
+        <div class="row">
+          <div class="col-md-6">
+            <input type="text" placeholder="This input has a type attribute" style="border: 2px solid green; padding: 5px;">
+          </div>
+          <div class="col-md-6">
+            <div class="code-example">
+              <code>input[type="text"] {<br>
+              &nbsp;&nbsp;border: 2px solid green;<br>
+              &nbsp;&nbsp;padding: 5px;<br>
+              }</code>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CSS Box Model Section -->
+    <section class="mb-5">
+      <h2><i class="fas fa-square me-2"></i>CSS Box Model</h2>
+      <p class="lead">Every HTML element is treated as a box with content, padding, border, and margin.</p>
+      
+      <div class="box-model-demo">
+        <div style="
+          background-color: #ffeb3b;
+          border: 10px solid #ff9800;
+          padding: 20px;
+          margin: 30px;
+          display: inline-block;
+          text-align: center;
+        ">
+          <strong>Content Area</strong><br>
+          <small>Padding: 20px</small><br>
+          <small>Border: 10px solid orange</small><br>
+          <small>Margin: 30px</small>
+        </div>
+      </div>
+
+      <div class="code-example">
+        <pre><code>.box {
+    background-color: #ffeb3b;
+    border: 10px solid #ff9800;
+    padding: 20px;
+    margin: 30px;
+    display: inline-block;
+}</code></pre>
+      </div>
+
+      <div class="row mt-3">
+        <div class="col-md-3">
+          <h5>Content</h5>
+          <p>The actual content of the element (text, images, etc.)</p>
+        </div>
+        <div class="col-md-3">
+          <h5>Padding</h5>
+          <p>Clear area around the content (inside the border)</p>
+        </div>
+        <div class="col-md-3">
+          <h5>Border</h5>
+          <p>A border that goes around the padding and content</p>
+        </div>
+        <div class="col-md-3">
+          <h5>Margin</h5>
+          <p>Clear area outside the border (between elements)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CSS Layouts Section -->
+    <section class="mb-5">
+      <h2><i class="fas fa-th-large me-2"></i>CSS Layouts</h2>
+      
+      <!-- Flexbox -->
+      <div class="flexbox-demo">
+        <h4>Flexbox Layout</h4>
+        <div class="flex-container">
+          <div class="flex-item">Box 1</div>
+          <div class="flex-item">Box 2</div>
+          <div class="flex-item">Box 3</div>
+        </div>
+        
+        <div class="code-example mt-3">
+          <pre><code>.flex-container {
+    display: flex;
+    justify-content: space-around;
+    background: lightgray;
+    padding: 10px;
+}
+
+.flex-item {
+    background: orange;
+    padding: 20px;
+    border: 2px solid black;
+}</code></pre>
+        </div>
+      </div>
+
+      <!-- Grid -->
+      <div class="grid-demo">
+        <h4>CSS Grid Layout</h4>
+        <div style="
+          display: grid;
+          grid-template-columns: repeat(3, 1fr);
+          gap: 10px;
+          background: #d4edda;
+          padding: 20px;
+          border-radius: 8px;
+        ">
+          <div style="background: #28a745; color: white; padding: 20px; text-align: center; border-radius: 5px;">Grid Item 1</div>
+          <div style="background: #28a745; color: white; padding: 20px; text-align: center; border-radius: 5px;">Grid Item 2</div>
+          <div style="background: #28a745; color: white; padding: 20px; text-align: center; border-radius: 5px;">Grid Item 3</div>
+          <div style="background: #28a745; color: white; padding: 20px; text-align: center; border-radius: 5px;">Grid Item 4</div>
+          <div style="background: #28a745; color: white; padding: 20px; text-align: center; border-radius: 5px;">Grid Item 5</div>
+          <div style="background: #28a745; color: white; padding: 20px; text-align: center; border-radius: 5px;">Grid Item 6</div>
+        </div>
+        
+        <div class="code-example mt-3">
+          <pre><code>.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    background: #d4edda;
+    padding: 20px;
+}</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- CSS Colors and Typography Section -->
+    <section class="mb-5">
+      <h2><i class="fas fa-palette me-2"></i>Colors and Typography</h2>
+      
+      <div class="row">
+        <div class="col-md-6">
+          <h4>Color Values</h4>
+          <div style="background: #ff0000; color: white; padding: 10px; margin: 5px 0; border-radius: 5px;">Hex: #ff0000 (Red)</div>
+          <div style="background: rgb(0, 255, 0); color: black; padding: 10px; margin: 5px 0; border-radius: 5px;">RGB: rgb(0, 255, 0) (Green)</div>
+          <div style="background: rgba(0, 0, 255, 0.5); color: white; padding: 10px; margin: 5px 0; border-radius: 5px;">RGBA: rgba(0, 0, 255, 0.5) (Blue with 50% opacity)</div>
+          <div style="background: hsl(60, 100%, 50%); color: black; padding: 10px; margin: 5px 0; border-radius: 5px;">HSL: hsl(60, 100%, 50%) (Yellow)</div>
+        </div>
+        <div class="col-md-6">
+          <h4>Typography Properties</h4>
+          <p style="font-family: 'Georgia', serif; font-size: 18px;">Font Family: Georgia, serif</p>
+          <p style="font-weight: bold;">Font Weight: Bold</p>
+          <p style="font-style: italic;">Font Style: Italic</p>
+          <p style="text-decoration: underline;">Text Decoration: Underline</p>
+          <p style="text-transform: uppercase;">Text Transform: Uppercase</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CSS Animations Section -->
+    <section class="mb-5">
+      <h2><i class="fas fa-magic me-2"></i>CSS Animations and Transitions</h2>
+      
+      <div class="animation-demo">
+        <h4>Hover Effects and Transitions</h4>
+        <div class="row">
+          <div class="col-md-4">
+            <div style="
+              background: #007bff;
+              color: white;
+              padding: 20px;
+              border-radius: 8px;
+              transition: all 0.3s ease;
+              cursor: pointer;
+            " onmouseover="this.style.transform='scale(1.1)'; this.style.background='#0056b3'" onmouseout="this.style.transform='scale(1)'; this.style.background='#007bff'">
+              Hover me! (Scale + Color)
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div style="
+              background: #28a745;
+              color: white;
+              padding: 20px;
+              border-radius: 8px;
+              transition: all 0.3s ease;
+              cursor: pointer;
+            " onmouseover="this.style.transform='rotate(5deg)'; this.style.background='#1e7e34'" onmouseout="this.style.transform='rotate(0deg)'; this.style.background='#28a745'">
+              Hover me! (Rotate + Color)
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div style="
+              background: #dc3545;
+              color: white;
+              padding: 20px;
+              border-radius: 8px;
+              transition: all 0.3s ease;
+              cursor: pointer;
+            " onmouseover="this.style.transform='translateY(-10px)'; this.style.boxShadow='0 10px 20px rgba(0,0,0,0.3)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">
+              Hover me! (Lift + Shadow)
+            </div>
+          </div>
+        </div>
+        
+        <div class="code-example mt-3">
+          <pre><code>.animated-box {
+    background: #007bff;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.animated-box:hover {
+    transform: scale(1.1);
+    background: #0056b3;
+}</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- Responsive Design Section -->
+    <section class="mb-5">
+      <h2><i class="fas fa-mobile-alt me-2"></i>Responsive Design</h2>
+      <p class="lead">CSS Media Queries allow you to apply different styles for different screen sizes.</p>
+      
+      <div class="responsive-box">
+        <h4>Responsive Box Example</h4>
+        <p>Resize your browser window to see how this box changes!</p>
+        <ul>
+          <li><strong>Large screens (>600px):</strong> Light coral background with white text</li>
+          <li><strong>Small screens (≤600px):</strong> Light green background with black text</li>
+        </ul>
+      </div>
+
+      <div class="code-example mt-3">
+        <pre><code>.responsive-box {
+    background-color: lightcoral;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .responsive-box {
+        background-color: lightgreen;
+        color: black;
+        border: 2px solid green;
+    }
+}</code></pre>
+      </div>
+    </section>
+
+    <!-- CSS Best Practices Section -->
+    <section class="mb-5">
+      <h2><i class="fas fa-check-circle me-2"></i>CSS Best Practices</h2>
+      <div class="row">
+        <div class="col-lg-6">
+          <div class="card border-success">
+            <div class="card-header bg-success text-white">
+              <h5 class="mb-0"><i class="fas fa-thumbs-up me-2"></i>Do's</h5>
+            </div>
+            <div class="card-body">
+              <ul class="list-unstyled">
+                <li><i class="fas fa-check text-success me-2"></i>Use external CSS files for better organization</li>
+                <li><i class="fas fa-check text-success me-2"></i>Use meaningful class names</li>
+                <li><i class="fas fa-check text-success me-2"></i>Write mobile-first CSS</li>
+                <li><i class="fas fa-check text-success me-2"></i>Use CSS variables for consistent values</li>
+                <li><i class="fas fa-check text-success me-2"></i>Minimize specificity conflicts</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="card border-danger">
+            <div class="card-header bg-danger text-white">
+              <h5 class="mb-0"><i class="fas fa-times-circle me-2"></i>Don'ts</h5>
+            </div>
+            <div class="card-body">
+              <ul class="list-unstyled">
+                <li><i class="fas fa-times text-danger me-2"></i>Don't use inline styles</li>
+                <li><i class="fas fa-times text-danger me-2"></i>Don't use !important unless necessary</li>
+                <li><i class="fas fa-times text-danger me-2"></i>Don't create overly specific selectors</li>
+                <li><i class="fas fa-times text-danger me-2"></i>Don't forget to test on different devices</li>
+                <li><i class="fas fa-times text-danger me-2"></i>Don't ignore browser compatibility</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-4 mt-5">
+    <div class="container">
+      <p>&copy; 2024 Web Development Learning Hub. Created by Swikriti Bashyal.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS and Popper.js -->
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.min.js"></script>
+  <!-- Custom JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>

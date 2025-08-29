@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Development Learning Hub</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- External CSS link -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+  <!-- Internal CSS  -->
+  <style>
+    .highlight {
+      background-color: #ffff00;
+      font-weight: bold;
+    }
+    #unique-text {
+      color: purple;
+      font-size: 22px;
+      font-style: italic;
+    }
+    .internal-box {
+      background-color: lightblue;
+      color: darkblue;
+      font-size: 18px;
+      border: 2px solid navy;
+      padding: 10px;
+      margin: 10px 0;
+    }
+    #special-text {
+      color: green;
+      font-weight: bold;
+    }
+    .styled-box {
+      color: white;
+      background-color: navy;
+      font-family: Arial, sans-serif;
+      border: 3px solid black;
+      padding: 15px;
+      margin: 10px;
+    }
+    /* Flexbox  */
+    .flex-container {
+      display: flex;
+      justify-content: space-around;
+      background: lightgray;
+      padding: 10px;
+    }
+    .flex-item {
+      background: orange;
+      padding: 20px;
+      border: 2px solid black;
+    }
+    .hero-section {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 80px 0;
+      text-align: center;
+    }
+    .topic-card {
+      transition: transform 0.3s ease;
+      margin-bottom: 20px;
+    }
+    .topic-card:hover {
+      transform: translateY(-5px);
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class="fas fa-code me-2"></i>Web Dev Hub
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">
+              <i class="fas fa-home me-1"></i>Home
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="html-basics.html">
+              <i class="fab fa-html5 me-1"></i>HTML
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="css-basics.html">
+              <i class="fab fa-css3-alt me-1"></i>CSS
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="bootstrap-basics.html">
+              <i class="fab fa-bootstrap me-1"></i>Bootstrap
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="javascript-basics.html">
+              <i class="fab fa-js-square me-1"></i>JavaScript
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8 mx-auto">
+          <h1 class="display-4 fw-bold mb-4">
+            <i class="fas fa-graduation-cap me-3"></i>
+            Welcome to Web Development Learning Hub
+          </h1>
+          <p class="lead mb-4">
+            Master the fundamentals of web development with hands-on examples and practical implementations
+          </p>
+          <p class="mb-0">
+            <strong>Swikriti Bashyal</strong> - Junior Stack Developer
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <div class="container mt-5 pt-5">
+    <!-- Topics Overview -->
+    <section class="mb-5">
+      <h2 class="text-center mb-5">Learning Topics</h2>
+      <div class="row">
+        <div class="col-md-6 col-lg-3">
+          <div class="card topic-card h-100">
+            <div class="card-body text-center">
+              <i class="fab fa-html5 fa-3x text-danger mb-3"></i>
+              <h5 class="card-title">HTML Basics</h5>
+              <p class="card-text">Learn HTML structure, elements, and semantic markup</p>
+              <a href="html-basics.html" class="btn btn-outline-danger">Learn HTML</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card topic-card h-100">
+            <div class="card-body text-center">
+              <i class="fab fa-css3-alt fa-3x text-primary mb-3"></i>
+              <h5 class="card-title">CSS Styling</h5>
+              <p class="card-text">Master CSS selectors, layouts, and responsive design</p>
+              <a href="css-basics.html" class="btn btn-outline-primary">Learn CSS</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card topic-card h-100">
+            <div class="card-body text-center">
+              <i class="fab fa-bootstrap fa-3x text-purple mb-3"></i>
+              <h5 class="card-title">Bootstrap Framework</h5>
+              <p class="card-text">Build responsive websites with Bootstrap components</p>
+              <a href="bootstrap-basics.html" class="btn btn-outline-purple">Learn Bootstrap</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card topic-card h-100">
+            <div class="card-body text-center">
+              <i class="fab fa-js-square fa-3x text-warning mb-3"></i>
+              <h5 class="card-title">JavaScript</h5>
+              <p class="card-text">Add interactivity and dynamic behavior to websites</p>
+              <a href="javascript-basics.html" class="btn btn-outline-warning">Learn JavaScript</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Coffee Shop Example Section -->
+    <section class="mb-5">
+      <h2 class="text-center mb-4">Coffee Shop Example</h2>
+      <div class="row">
+        <div class="col-lg-8 mx-auto">
+          <div class="card">
+            <div class="card-body">
+              <h3 class="Coffee-heading">Welcome to my Coffee Shop</h3>
+              <p class="Coffee-text">We offer you <strong>All-day breakfast</strong>, <strong>Cafe-lunch</strong>, and <strong>Coffee-Blends</strong>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CSS Examples Section -->
+    <section class="mb-5">
+      <h2 class="text-center mb-4">CSS Implementation Examples</h2>
+      
+      <!-- Inline CSS Example -->
+      <div class="row mb-4">
+        <div class="col-md-6">
+          <h4>Inline CSS</h4>
+          <p style="color: red; font-size: 20px; border: 1px solid red; padding: 5px;">
+            This is styled using <strong>Inline CSS</strong>.
+          </p>
+        </div>
+        <div class="col-md-6">
+          <h4>CSS Classes</h4>
+          <p class="highlight">This text uses a CSS Class....</p>
+          <p id="unique-text">This text uses a CSS ID....</p>
+        </div>
+      </div>
+
+      <!-- Internal CSS Example -->
+      <div class="row mb-4">
+        <div class="col-md-6">
+          <h4>Internal CSS</h4>
+          <div class="internal-box">
+            This is styled using <strong>Internal CSS</strong>.
+            <p id="special-text">Selectors, Classes, and IDs applied here.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <h4>External CSS</h4>
+          <div class="external-box">
+            This is styled using <strong>External CSS</strong>.
+          </div>
+        </div>
+      </div>
+
+      <!-- Layout Examples -->
+      <div class="row mb-4">
+        <div class="col-md-6">
+          <h4>Styled Box</h4>
+          <div class="styled-box">
+            This box demonstrates colors, fonts, borders, and padding.
+          </div>
+        </div>
+        <div class="col-md-6">
+          <h4>Responsive Box</h4>
+          <div class="responsive-box">
+            Resize the screen to see me change color! (Media Queries in action)
+          </div>
+        </div>
+      </div>
+
+      <!-- Flexbox Layout -->
+      <div class="row">
+        <div class="col-12">
+          <h4>Flexbox Layout</h4>
+          <div class="flex-container">
+            <div class="flex-item">Box 1</div>
+            <div class="flex-item">Box 2</div>
+            <div class="flex-item">Box 3</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-4 mt-5">
+    <div class="container">
+      <p>&copy; 2024 Web Development Learning Hub. Created by Swikriti Bashyal.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS and Popper.js -->
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.min.js"></script>
+  <!-- Custom JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
